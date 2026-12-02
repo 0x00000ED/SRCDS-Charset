@@ -13,7 +13,7 @@ Fixes broken Cyrillic and other non-ASCII characters (mojibake) in the SRCDS con
 ## Usage
 1. Download `srcds-charset.bat`.
 2. Place it into your server root folder (next to `srcds.exe` or `srcds_win64.exe`).
-3. Run `SRCDS-Charset.bat` and choose an option:
+3. Run `srcds-charset.bat` and choose an option:
    - **1:** Enable UTF-8 and Consolas font.
    - **2:** Disable UTF-8 and delete the registry entry.
 4. Restart your server for changes to take effect.
